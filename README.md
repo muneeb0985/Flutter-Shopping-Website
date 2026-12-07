@@ -52,7 +52,9 @@ The projects are maintained as part of an ongoing learning and development journ
 
 ![Mobile Application](https://img.shields.io/badge/Category-Mobile%20Application-02569B?style=flat-square)
 
-A shopping application interface developed using Flutter and Dart. The project focuses on building a mobile user interface and exploring Flutter's widget-based development approach.
+A shopping application interface developed using Flutter and Dart.
+
+The project focuses on building a mobile user interface and exploring Flutter's widget-based development approach.
 
 **Files:**
 
@@ -60,8 +62,6 @@ A shopping application interface developed using Flutter and Dart. The project f
 |---|---|
 | `flutter shoppping app.dart` | Main shopping application interface. |
 | `profile.dart` | Profile-related screen or interface component. |
-
-> **Tip:** The main file name contains extra spaces and a spelling error (`shoppping`). Consider renaming it to `main.dart` to follow Flutter conventions.
 
 **Technologies:**
 
@@ -81,7 +81,7 @@ A shopping application interface developed using Flutter and Dart. The project f
 
 ![Web Development](https://img.shields.io/badge/Category-Web%20Development-E34F26?style=flat-square)
 
-A separate collection of web development files built using standard frontend technologies.
+This repository also contains a separate collection of web development files built using standard frontend technologies.
 
 **Files:**
 
@@ -104,7 +104,7 @@ A separate collection of web development files built using standard frontend tec
 - Adding interactivity with JavaScript.
 - Understanding how frontend technologies work together.
 
-> **Note:** The exact purpose and functionality of this web project can be documented further once its implementation is clearly identified.
+*The exact purpose and functionality of this web project can be documented further once its implementation is clearly identified.*
 
 ---
 
@@ -151,7 +151,9 @@ Project/
 
 ### Recommended Repository Organization
 
-For better project management and portfolio presentation, each independent project can eventually have its own repository. For example:
+For better project management and portfolio presentation, each independent project can eventually have its own repository.
+
+For example:
 
 ```text
 GitHub/
@@ -181,4 +183,77 @@ Since this repository contains different types of projects, the setup process de
 
 **Prerequisites:**
 
-- Flutter
+- Flutter SDK
+- Dart SDK
+- Android Studio or VS Code
+- Android emulator or physical device
+
+**Run the application:**
+
+If the Flutter files are organized inside a Flutter project:
+
+```bash
+flutter pub get
+flutter run
+```
+
+### Web Development Project
+
+**Prerequisites:**
+
+- A modern web browser
+- A code editor such as VS Code
+
+**Run the project:**
+
+1. Open the web project directory.
+2. Open `index.html` in your browser.
+3. Interact with the web page.
+
+For a better development experience, you can also use the Live Server extension in VS Code.
+
+---
+
+## Learning Objectives
+
+These projects provide practical experience with:
+
+- Exploring different programming languages and frameworks.
+- Developing mobile application interfaces.
+- Understanding Flutter and Dart fundamentals.
+- Building web interfaces using HTML and CSS.
+- Adding interactivity using JavaScript.
+- Organizing source code into separate files.
+- Practicing independent software development.
+- Understanding different frontend development workflows.
+
+---
+
+## Future Improvements
+
+The repository can be improved by:
+
+- Separating independent projects into dedicated repositories.
+- Adding individual README files for each project.
+- Organizing Flutter code using a standard project structure.
+- Adding screenshots of completed application interfaces.
+- Improving UI consistency and responsiveness.
+- Adding more Flutter and web development projects.
+- Documenting the purpose and functionality of each project.
+- Including installation instructions and project demonstrations.
+
+---
+
+## About
+
+This repository represents my hands-on development practice and exploration of different technologies.
+
+Rather than focusing on a single framework, it provides a space to experiment with mobile and web development, improve programming skills, and build practical projects.
+
+---
+
+<div align="center">
+
+**Built with curiosity, consistency, and a passion for development.**
+
+</div>
