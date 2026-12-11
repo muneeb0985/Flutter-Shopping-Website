@@ -1,146 +1,144 @@
-# Development Practice Projects
+# 🚀 Development Practice Projects
 
-A collection of independent, self-built projects created to explore
-programming languages, frameworks, and software development concepts
-through practical implementation.
+A collection of independent, self-built projects created to explore programming languages, frontend technologies, mobile application development, and software development concepts through practical implementation.
 
-::: {align="center"}
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
 
-**A collection of independent development practice projects**
-:::
+<p align="center">
+  <strong>Learn by Building • Practice by Implementing • Improve by Exploring</strong>
+</p>
 
-------------------------------------------------------------------------
+---
 
-## Table of Contents
+## 📌 Table of Contents
 
--   [Overview](#overview)
--   [Projects Included](#projects-included)
-    -   [Flutter Shopping App](#1-flutter-shopping-app)
-    -   [Web Development Project](#2-web-development-project)
--   [Technology Stack](#technology-stack)
--   [Repository Structure](#repository-structure)
--   [Getting Started](#getting-started)
--   [Learning Objectives](#learning-objectives)
--   [Future Improvements](#future-improvements)
--   [About](#about)
+- [Overview](#-overview)
+- [Projects Included](#-projects-included)
+  - [Flutter Shopping App](#1-flutter-shopping-app)
+  - [Web Development Project](#2-web-development-project)
+- [Technology Stack](#-technology-stack)
+- [Repository Structure](#-repository-structure)
+- [Getting Started](#-getting-started)
+- [Learning Objectives](#-learning-objectives)
+- [Future Improvements](#-future-improvements)
+- [About](#-about)
 
-------------------------------------------------------------------------
+---
 
-## Overview
+## 📖 Overview
 
-This repository brings together independent practice projects developed
-to strengthen practical programming and software development skills.
+This repository contains multiple independent development practice projects built to strengthen programming fundamentals and gain hands-on experience with different technologies.
 
-Each project explores a different set of technologies and provides
-hands-on experience with their development workflows.
+Each project focuses on exploring a particular development environment, understanding its core concepts, and applying them through practical implementation.
 
-The repository currently includes:
+### Projects at a Glance
 
--   A mobile shopping application interface built with Flutter and Dart.
--   A web development project built with HTML, CSS, and JavaScript.
+| Project | Category | Technologies |
+|---|---|---|
+| Flutter Shopping App | Mobile Development | Flutter, Dart |
+| Web Development Project | Frontend Development | HTML, CSS, JavaScript |
 
-These projects are maintained as part of an ongoing learning and
-development journey.
+The repository serves as a practical learning space for experimenting with different development approaches and improving software development skills.
 
-## Projects Included
+---
+
+## 💻 Projects Included
 
 ### 1. Flutter Shopping App
 
-`<kbd>`{=html}Mobile Application`</kbd>`{=html}
+**Category:** Mobile Application Development
 
-A shopping application interface developed using **Flutter** and
-**Dart**. The project focuses on building a mobile user interface and
-learning Flutter's widget-based development approach.
+A shopping application interface developed using **Flutter and Dart**. This project explores Flutter's widget-based architecture and provides practical experience in building mobile application interfaces.
 
-**Project files**
+**Project Files**
 
-  File                           Description
-  ------------------------------ ------------------------------------------------
-  `flutter shoppping app.dart`   Main shopping application interface.
-  `profile.dart`                 Profile-related screen or interface component.
+| File | Description |
+|---|---|
+| `flutter shoppping app.dart` | Main shopping application interface |
+| `profile.dart` | Profile-related screen or interface component |
 
-**Technologies**
+**Technologies Used**
 
--   Flutter
--   Dart
--   Flutter Widgets
+- Flutter
+- Dart
+- Flutter Widgets
 
-**Learning focus**
+**Key Learning Areas**
 
--   Building mobile application interfaces.
--   Understanding Flutter widgets.
--   Organizing application screens.
--   Working with the Dart programming language.
--   Developing reusable UI components.
+- Building mobile application interfaces with Flutter.
+- Understanding the widget-based development approach.
+- Organizing application screens into separate files.
+- Working with Dart syntax and fundamentals.
+- Developing reusable user interface components.
+
+---
 
 ### 2. Web Development Project
 
-`<kbd>`{=html}Web Development`</kbd>`{=html}
+**Category:** Frontend Web Development
 
-A separate set of web development files built with standard frontend
-technologies.
+A separate web development project built using standard frontend technologies. It provides hands-on practice with HTML, CSS, and JavaScript.
 
-**Project files**
+**Project Files**
 
-  File           Description
-  -------------- --------------------------------------------
-  `index.html`   HTML structure of the web project.
-  `index.js`     JavaScript functionality and interactions.
-  `style.css`    Styling and visual presentation.
+| File | Description |
+|---|---|
+| `index.html` | Structure and content of the web page |
+| `index.js` | JavaScript functionality and interactions |
+| `style.css` | Styling, layout, and visual presentation |
 
-**Technologies**
+**Technologies Used**
 
--   HTML5
--   CSS3
--   JavaScript
+- HTML5
+- CSS3
+- JavaScript
 
-**Learning focus**
+**Key Learning Areas**
 
--   Structuring web pages with HTML.
--   Designing interfaces with CSS.
--   Adding interactivity with JavaScript.
--   Understanding how frontend technologies work together.
+- Structuring web pages using HTML.
+- Designing layouts and interfaces with CSS.
+- Adding functionality and interactivity using JavaScript.
+- Connecting HTML, CSS, and JavaScript files.
+- Understanding the fundamentals of frontend development.
 
-*The specific purpose and functionality of this web project can be
-documented in more detail once its implementation is identified.*
+*Note: The specific purpose and features of this web project can be documented further as its implementation is expanded.*
 
-------------------------------------------------------------------------
+---
 
-## Technology Stack
+## 🛠️ Technology Stack
 
-The repository currently includes projects developed with the following
-technologies:
+The repository includes the following programming languages and development technologies:
 
-  Technology   Purpose
-  ------------ ----------------------------------------------------
-  Flutter      Cross-platform mobile application development
-  Dart         Programming language used for Flutter applications
-  HTML5        Web page structure
-  CSS3         Web page styling and layout
-  JavaScript   Web application functionality and interactivity
+| Technology | Purpose |
+|---|---|
+| Flutter | Cross-platform mobile application development |
+| Dart | Programming language used with Flutter |
+| HTML5 | Web page structure and content |
+| CSS3 | Web page styling and layout |
+| JavaScript | Web functionality and interactivity |
 
-::: {align="center"}
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-:::
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
 
-------------------------------------------------------------------------
+---
 
-## Repository Structure
+## 📂 Repository Structure
 
-The current repository contains files from multiple independent practice
-projects:
+The current repository contains files from multiple independent practice projects.
 
-``` text
-Project/
+```text
+Development-Practice-Projects/
 │
 ├── flutter shoppping app.dart
 ├── profile.dart
@@ -152,13 +150,10 @@ Project/
 
 ### Recommended Organization
 
-For easier maintenance and presentation, each independent project can
-eventually be moved into its own directory or repository.
+As the repository grows, individual projects can be organized into separate directories for better maintainability.
 
-For example:
-
-``` text
-GitHub/
+```text
+Development-Practice-Projects/
 │
 ├── flutter-shopping-app/
 │   ├── lib/
@@ -166,101 +161,105 @@ GitHub/
 │   │   └── profile.dart
 │   └── README.md
 │
-└── web-development-project/
-    ├── index.html
-    ├── index.js
-    ├── style.css
-    └── README.md
+├── web-development-project/
+│   ├── index.html
+│   ├── index.js
+│   ├── style.css
+│   └── README.md
+│
+└── README.md
 ```
 
-This is a suggested organization for future development, not a
-description of the current repository structure.
+*The second structure is a suggested future organization, not the current repository layout.*
 
-------------------------------------------------------------------------
+---
 
-## Getting Started
+## ⚙️ Getting Started
 
-The setup process depends on which project you want to run.
+Each project has its own setup requirements.
 
-### Flutter Shopping App
+### 1. Flutter Shopping App
 
 **Prerequisites**
 
--   Flutter SDK
--   Dart SDK
--   Android Studio or Visual Studio Code
--   Android emulator or physical device
+- Flutter SDK
+- Dart SDK
+- Visual Studio Code or Android Studio
+- Android emulator or physical device
 
-**Run the application**
+**Installation and Execution**
 
-If the Dart files are placed inside a properly configured Flutter
-project, open that project directory and run:
+If the Dart files are placed inside a properly configured Flutter project:
 
-``` bash
+```bash
+# Install project dependencies
 flutter pub get
+
+# Run the application
 flutter run
 ```
 
-### Web Development Project
+**Documentation:** [Flutter Official Documentation](https://docs.flutter.dev/)
+
+### 2. Web Development Project
 
 **Prerequisites**
 
--   A modern web browser
--   A code editor such as Visual Studio Code
+- Modern web browser
+- Visual Studio Code or another code editor
 
-**Run the project**
+**Execution Steps**
 
-1.  Open the web project directory.
-2.  Open `index.html` in your browser.
-3.  Interact with the web page.
+1. Open the web project directory.
+2. Locate `index.html`.
+3. Open the file in your preferred browser.
+4. Interact with the web page.
 
-For a more convenient development workflow, you can also use the Live
-Server extension in Visual Studio Code.
+For a more convenient development experience, you can use the **Live Server** extension in Visual Studio Code.
 
-------------------------------------------------------------------------
+---
 
-## Learning Objectives
+## 🎯 Learning Objectives
 
-These projects provide practical experience with:
+These projects provide practical experience in the following areas:
 
--   Exploring different programming languages and frameworks.
--   Developing mobile application interfaces.
--   Understanding Flutter and Dart fundamentals.
--   Building web interfaces using HTML and CSS.
--   Adding interactivity using JavaScript.
--   Organizing source code into separate files.
--   Practicing independent software development.
--   Understanding different frontend development workflows.
+- Exploring different programming languages and frameworks.
+- Understanding mobile application development fundamentals.
+- Building interfaces using Flutter and Dart.
+- Creating web pages using HTML and CSS.
+- Implementing frontend interactions with JavaScript.
+- Organizing application code into separate files.
+- Understanding different frontend development workflows.
+- Improving problem-solving and independent development skills.
+- Applying programming concepts through practical projects.
 
-------------------------------------------------------------------------
+---
 
-## Future Improvements
+## 🔮 Future Improvements
 
-The repository can be expanded and improved by:
+Planned improvements and possible additions include:
 
--   Separating independent projects into dedicated repositories or
-    folders.
--   Adding a README file for each individual project.
--   Organizing Flutter code using a standard Flutter project structure.
--   Adding screenshots of completed application interfaces.
--   Improving user-interface consistency and responsiveness.
--   Adding more Flutter and web development projects.
--   Documenting the purpose and functionality of each project.
--   Including setup instructions and project demonstrations.
+- [ ] Organize each project into its own directory.
+- [ ] Add individual README files for each project.
+- [ ] Improve Flutter application structure and code organization.
+- [ ] Add screenshots and demonstrations of completed interfaces.
+- [ ] Improve UI consistency and responsiveness.
+- [ ] Document the functionality of each project in greater detail.
+- [ ] Add more mobile and web development projects.
+- [ ] Expand practical experience with additional frameworks and technologies.
 
-------------------------------------------------------------------------
+---
 
-## About
+## 👨‍💻 About
 
-This repository represents hands-on development practice and exploration
-of different technologies.
+This repository represents an ongoing journey of learning, experimentation, and practical software development.
 
-Rather than focusing on a single framework, it provides a space to
-experiment with mobile and web development, improve programming skills,
-and build practical projects.
+It brings together independent projects built to explore different technologies, strengthen programming fundamentals, and gain experience through hands-on implementation.
 
-------------------------------------------------------------------------
+The goal is simple: **keep learning, keep building, and keep improving.**
 
-::: {align="center"}
-**Built with curiosity, consistency, and a passion for development.**
-:::
+---
+
+<p align="center">
+  <strong>Built with curiosity, consistency, and a passion for software development. 🚀</strong>
+</p>
