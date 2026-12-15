@@ -1,616 +1,431 @@
-# 🌸 Iris Flower Classification Using K-Nearest Neighbors (KNN)
-### Supervised Machine Learning | Multi-Class Classification
+# 📱 Flutter Applications & Weather Website
 
-A supervised machine learning project that classifies iris flowers into three different species using the **K-Nearest Neighbors (KNN)** algorithm and **Scikit-learn**.
+### A Collection of Mobile and Web Development Projects
 
-The model analyzes four numerical measurements of an iris flower — sepal length, sepal width, petal length, and petal width — to predict its species.
-
-This project demonstrates a fundamental machine learning workflow, covering dataset exploration, feature preparation, model training, prediction, and performance evaluation.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-  <img src="https://img.shields.io/badge/Algorithm-KNN-7952B3?style=for-the-badge" alt="KNN"/>
-  <img src="https://img.shields.io/badge/Problem-Multi--Class%20Classification-0D6EFD?style=for-the-badge" alt="Classification"/>
-  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed"/>
-</p>
-
-<p align="center">
-  <strong>Internship Project • Supervised Learning • Classification • Model Evaluation</strong>
-</p>
+A collection of three application projects developed using **Flutter, Dart, HTML, CSS, and JavaScript**. This repository demonstrates fundamental application development concepts, including Flutter UI design, multi-screen navigation, product displays, shopping cart layouts, API integration, dynamic weather information, and personal profile presentation.
 
 ---
 
-## 📌 Table of Contents
+## 📌 Projects Overview
 
-- [Overview](#-overview)
-- [Problem Statement](#-problem-statement)
-- [Project Objectives](#-project-objectives)
-- [Dataset](#-dataset)
-- [Technology Stack](#-technology-stack)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Machine Learning Workflow](#-machine-learning-workflow)
-- [Understanding KNN](#-understanding-the-knn-algorithm)
-- [Model Configuration](#-model-configuration)
-- [Results and Evaluation](#-results-and-evaluation)
-- [Future Improvements](#-future-improvements)
-- [Learning Outcomes](#-learning-outcomes)
-- [License](#-license)
+| Project | Technologies | Description |
+|---|---|---|
+| 🛍️ My Shopping App | Flutter, Dart | A shopping application with product categories, cart, and checkout screens. |
+| 🌦️ Weather Website | HTML, CSS, JavaScript, OpenWeatherMap API | A weather website that retrieves and displays weather information for searched cities. |
+| 👤 Profile App | Flutter, Dart | A personal profile application displaying personal information and educational background. |
 
 ---
+
+# 🛍️ 1. My Shopping App
 
 ## 📖 Overview
 
-**Iris Flower Classification** is a supervised machine learning project that predicts the species of an iris flower based on its physical measurements.
+My Shopping App is a basic shopping application developed using **Flutter and Dart**. It provides a simple shopping interface where users can navigate between different product categories, view product cards, access a shopping cart, and proceed to an order confirmation screen.
 
-The project implements the **K-Nearest Neighbors (KNN)** algorithm, a distance-based classification technique that identifies the nearest data points and predicts the class based on their majority vote.
+The application demonstrates Flutter's widget system, screen navigation, reusable UI components, and basic price calculations.
 
-The classifier uses four input features:
+## ✨ Features
 
-- Sepal Length
-- Sepal Width
-- Petal Length
-- Petal Width
+- **Splash Screen:** Displays the application name and welcome message before navigating to the home screen.
+- **Home Screen:** Provides navigation to different shopping categories.
+- **Clothing Category:** Displays clothing products in a two-column grid.
+- **Vegetables Category:** Displays vegetable products with their names and prices.
+- **Fruits Category:** Displays fruit products with their names and prices.
+- **Product Cards:** Reusable product component displaying an image, product name, price, and Add to Cart button.
+- **Shopping Cart:** Displays predefined cart items and their individual prices.
+- **Price Calculation:** Calculates the total price of the items displayed in the cart.
+- **Checkout Screen:** Displays the calculated order total and a Confirm Order button.
 
-Based on these measurements, the model predicts one of three iris species:
+## 🔄 Application Workflow
 
-- Iris-setosa
-- Iris-versicolor
-- Iris-virginica
+1. The application starts with a splash screen.
+2. After three seconds, the user is redirected to the home screen.
+3. The user selects a product category.
+4. Products are displayed in a grid layout.
+5. The user can navigate to the shopping cart.
+6. The cart displays sample products and calculates their total price.
+7. The user proceeds to the checkout screen.
+8. The order confirmation screen displays the total amount.
 
-The project uses the built-in Iris dataset provided by Scikit-learn and demonstrates the essential steps involved in developing and evaluating a machine learning classification model.
+## 🛠️ Technologies Used
 
-### Project Highlights
+- **Flutter:** Cross-platform UI framework.
+- **Dart:** Programming language.
+- **Material Design:** Flutter UI components.
+- **Navigator:** Screen-to-screen navigation.
+- **GridView.builder:** Dynamic product grid layouts.
+- **Image.network:** Loading product images from URLs.
 
-| Component | Implementation |
+## 🧩 Main Components
+
+| Component | Responsibility |
 |---|---|
-| Programming Language | Python |
-| Machine Learning Library | Scikit-learn |
-| Algorithm | K-Nearest Neighbors |
-| Learning Type | Supervised Learning |
-| Problem Type | Multi-Class Classification |
-| Dataset | Iris Flower Dataset |
-| Input Features | 4 |
-| Target Classes | 3 |
-| Training Data | 80% |
-| Testing Data | 20% |
-| Evaluation Metric | Accuracy |
+| `MyApp` | Initializes the Flutter application. |
+| `SplashScreen` | Displays the introductory screen. |
+| `HomePage` | Provides navigation to shopping categories. |
+| `ClothingPage` | Displays clothing products. |
+| `VegetablePage` | Displays vegetable products. |
+| `FruitPage` | Displays fruit products. |
+| `ProductItem` | Reusable product card widget. |
+| `CartPage` | Displays cart items and calculates the total. |
+| `OrderPage` | Displays the order total and confirmation button. |
+
+## ⚙️ Implementation Details
+
+- Uses `MaterialApp` and `Scaffold` to structure the application.
+- Uses `Navigator.push()` to move between screens.
+- Uses `Navigator.pushReplacement()` to replace the splash screen with the home screen.
+- Uses `GridView.builder()` to display products.
+- Uses a reusable `ProductItem` widget to reduce repeated UI code.
+- Uses the `fold()` method to calculate the shopping cart total.
+
+## ⚠️ Current Limitations
+
+- The Add to Cart buttons do not currently add products to the cart.
+- Cart items are predefined rather than dynamically managed.
+- Product information is hardcoded.
+- Checkout confirmation is not connected to an order-processing system.
+- No payment gateway or database integration is implemented.
 
 ---
 
-## 🎯 Problem Statement
+# 🌦️ 2. Weather Website
 
-Given four numerical measurements of an iris flower, the objective is to predict which species the flower belongs to.
+## 📖 Overview
 
-The model analyzes the relationship between flower measurements and their corresponding species labels to classify previously unseen samples.
+The Weather Website is a simple, interactive web application developed using **HTML, CSS, and JavaScript**. It uses the **OpenWeatherMap API** to retrieve weather information based on a city entered by the user.
 
-This is a **multi-class classification problem** because the model must choose one class from three possible categories.
+The application fetches weather data and dynamically displays the city's temperature, weather description, humidity, wind information, and precipitation details.
 
-### Expected Output
+## ✨ Features
 
-| Input | Prediction |
+- **City Search:** Allows users to enter a city name.
+- **Weather API Integration:** Retrieves weather information from OpenWeatherMap.
+- **Temperature Display:** Shows temperature in Celsius.
+- **Weather Description:** Displays the current weather condition.
+- **Weather Emojis:** Displays weather-related emojis based on conditions such as clouds, rain, snow, and clear skies.
+- **Humidity Information:** Displays humidity percentage.
+- **Wind Information:** Displays wind speed.
+- **Precipitation Information:** Displays available rainfall or snowfall measurements.
+- **Error Handling:** Displays an error message when a city cannot be found or a request fails.
+- **Dynamic Content:** Updates weather information without reloading the page.
+
+## 🔄 How It Works
+
+1. The user opens the weather website.
+2. The user enters a city name in the search field.
+3. The JavaScript code captures the form submission.
+4. The application sends an HTTP request to the OpenWeatherMap API.
+5. The API returns weather information in JSON format.
+6. JavaScript processes the response.
+7. The website updates the weather information dynamically.
+8. If the city is invalid or the request fails, an error message is displayed.
+
+## 🛠️ Technologies Used
+
+- **HTML5:** Defines the website structure.
+- **CSS3:** Handles styling and layout through `style.css`.
+- **JavaScript:** Manages application logic and dynamic content.
+- **Fetch API:** Sends HTTP requests to the weather service.
+- **OpenWeatherMap API:** Provides weather information.
+- **DOM Manipulation:** Updates website elements dynamically.
+
+## 🌤️ Weather Information Displayed
+
+| Information | Description |
 |---|---|
-| Sepal Length | Numerical Measurement |
-| Sepal Width | Numerical Measurement |
-| Petal Length | Numerical Measurement |
-| Petal Width | Numerical Measurement |
-| **Predicted Output** | **Iris Species** |
+| City Name | Displays the searched city. |
+| Temperature | Shows temperature in Celsius. |
+| Weather Description | Displays conditions such as cloudy, clear, or rainy. |
+| Weather Emoji | Shows an emoji based on the weather condition. |
+| Humidity | Displays humidity percentage. |
+| Wind Speed | Displays the wind speed returned by the API. |
+| Precipitation | Displays rainfall or snowfall measurements when available. |
 
----
+## 🔌 API Integration
 
-## 🚀 Project Objectives
+The application uses the OpenWeatherMap Current Weather Data API.
 
-The main objectives of this project are:
-
-- Understand the fundamentals of supervised machine learning.
-- Explore and understand the Iris dataset.
-- Implement the K-Nearest Neighbors algorithm using Scikit-learn.
-- Separate input features from target labels.
-- Split the dataset into training and testing sets.
-- Train a classification model using training data.
-- Generate predictions for unseen samples.
-- Evaluate classification performance using accuracy.
-- Understand how distance-based classification works.
-
----
-
-## 🌼 Dataset
-
-The project uses the classic **Iris Flower Dataset**, which is loaded directly from Scikit-learn using the `load_iris()` function.
-
-### Loading the Dataset
-
-```python
-from sklearn.datasets import load_iris
-
-iris = load_iris()
-```
-
-### Dataset Overview
-
-| Property | Description |
-|---|---|
-| Dataset Name | Iris Flower Dataset |
-| Total Samples | 150 |
-| Input Features | 4 |
-| Target Classes | 3 |
-| Problem Type | Multi-Class Classification |
-| Data Type | Numerical |
-| Dataset Source | Scikit-learn |
-
-### Input Features
-
-Each flower is represented using four numerical measurements.
-
-| Feature | Description |
-|---|---|
-| Sepal Length | Length of the flower's sepal |
-| Sepal Width | Width of the flower's sepal |
-| Petal Length | Length of the flower's petal |
-| Petal Width | Width of the flower's petal |
-
-### Target Classes
-
-The dataset contains three different iris species:
-
-| Label | Species |
-|---|---|
-| 0 | Iris-setosa |
-| 1 | Iris-versicolor |
-| 2 | Iris-virginica |
-
-### Iris Flower Species
-
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Irissetosa1.jpg/320px-Irissetosa1.jpg" width="30%" alt="Iris Setosa"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Blue_Flag%2C_Ottawa.jpg/320px-Blue_Flag%2C_Ottawa.jpg" width="30%" alt="Iris Versicolor"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Iris_virginica.jpg/320px-Iris_virginica.jpg" width="30%" alt="Iris Virginica"/>
-</p>
-
-<p align="center">
-  <sub>Iris-setosa • Iris-versicolor • Iris-virginica</sub>
-</p>
-
----
-
-## 🛠️ Technology Stack
-
-The project uses Python and Scikit-learn to implement the machine learning classification workflow.
-
-### Technologies & Libraries
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-</p>
-
-| Technology / Library | Purpose |
-|---|---|
-| **Python 3.x** | Main programming language |
-| **Scikit-learn** | Machine learning implementation |
-| `sklearn.datasets` | Loads the Iris dataset |
-| `sklearn.model_selection` | Splits data into training and testing sets |
-| `sklearn.neighbors` | Provides the KNN classifier |
-| `sklearn.metrics` | Evaluates model accuracy |
-
-### Machine Learning Concepts
-
-- Supervised Learning
-- K-Nearest Neighbors (KNN)
-- Multi-Class Classification
-- Feature Selection
-- Training and Testing Data
-- Distance-Based Classification
-- Model Training
-- Prediction
-- Performance Evaluation
-
----
-
-## 📂 Project Structure
-
-The project follows a simple structure centered around the main Python implementation.
+**API Endpoint:**
 
 ```text
-iris-knn-classifier/
+https://api.openweathermap.org/data/2.5/weather
+```
+
+**Request Parameters:**
+
+- `q`: City name.
+- `appid`: API key.
+- `units=metric`: Returns temperature in Celsius.
+
+### JavaScript Concepts Used
+
+- Async/Await
+- Fetch API
+- Promises
+- Try/Catch error handling
+- DOM Manipulation
+- Event Listeners
+- Conditional Statements
+- JSON Response Handling
+
+## ⚠️ Current Limitations
+
+- Weather information is searched by city name only.
+- The application does not include automatic location detection.
+- Forecast information is not implemented.
+- The interface depends on an internet connection and API availability.
+- Precipitation is calculated using available rainfall and snowfall measurements rather than a dedicated precipitation probability field.
+
+---
+
+# 👤 3. Profile App
+
+## 📖 Overview
+
+Profile App is a simple personal profile mobile application developed using **Flutter and Dart**. It presents personal information and educational background through multiple screens.
+
+The application demonstrates Flutter UI development, navigation between screens, image display, text styling, and layout organization.
+
+## ✨ Features
+
+- **Welcome Screen:** Displays a welcome message and profile introduction.
+- **Profile Information:** Displays personal information such as name, contact details, email address, and GitHub information.
+- **Profile Image:** Displays a profile picture using a network image.
+- **Education Screen:** Presents educational qualifications and institution names.
+- **Multi-Screen Navigation:** Allows users to navigate between the welcome, information, and education screens.
+- **Custom Styling:** Uses different background colors, text styles, spacing, and Flutter widgets.
+
+## 🔄 Application Workflow
+
+1. The application starts with the welcome screen.
+2. The user selects the See My Info button.
+3. The profile information screen opens.
+4. The user can view the profile image and personal information.
+5. The user selects the Education button.
+6. The education screen displays academic qualifications and institutions.
+
+## 🛠️ Technologies Used
+
+- **Flutter:** Mobile application development framework.
+- **Dart:** Programming language.
+- **Material Design:** UI components and layouts.
+- **Navigator:** Navigation between application screens.
+- **CircleAvatar:** Displays the profile image.
+- **Image.network:** Loads images from external URLs.
+- **Column and Container:** Organizes application elements.
+- **Text and ElevatedButton:** Displays information and interactive buttons.
+
+## 🧩 Main Components
+
+| Component | Responsibility |
+|---|---|
+| `MyApp` | Initializes the application. |
+| `FirstPage` | Displays the welcome screen. |
+| `SecondPage` | Displays personal profile information. |
+| `ThirdPage` | Displays educational background. |
+
+## 📚 Information Displayed
+
+### Personal Information
+
+- Name
+- Telephone number
+- Email address
+- GitHub information
+- Profile picture
+
+### Educational Background
+
+- **BS in Software Engineering:** Sir Syed University of Engineering and Technology.
+- **SSC:** Army Public School (COD).
+- **HSC:** Government Degree Boys College (Gulistan-e-Johar).
+
+## ⚠️ Current Limitations
+
+- Profile information is hardcoded.
+- No profile editing functionality is implemented.
+- No authentication or database integration is included.
+- Images are loaded from external URLs.
+- No dedicated contact or social media integration is implemented.
+
+---
+
+# 🚀 Installation and Setup
+
+## Prerequisites
+
+Before running these projects, make sure you have the following tools installed:
+
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
+- Google Chrome or another modern web browser
+- Internet connection
+- OpenWeatherMap API key for the Weather Website
+
+## 1. Run My Shopping App
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the shopping application directory:
+
+```bash
+cd shopping-app
+```
+
+Install dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## 2. Run Weather Website
+
+Navigate to the weather website directory:
+
+```bash
+cd weather-website
+```
+
+Open `index.html` in your browser.
+
+Before running the application, configure your OpenWeatherMap API key in `index.js`:
+
+```javascript
+const apiKey = "YOUR_OPENWEATHERMAP_API_KEY";
+```
+
+**Security Note:** Avoid committing real API keys to a public GitHub repository. Use a suitable configuration approach and rotate any key that has already been exposed publicly.
+
+## 3. Run Profile App
+
+Navigate to the profile application directory:
+
+```bash
+cd profile-app
+```
+
+Install Flutter dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+---
+
+# 📂 Repository Structure
+
+The following is a suggested structure for organizing all three projects:
+
+```text
+Flutter-and-Web-Development-Projects/
 │
-├── iris_knn.py
+├── Shopping-App/
+│   ├── lib/
+│   │   └── main.dart
+│   ├── pubspec.yaml
+│   └── README.md
 │
-├── requirements.txt
+├── Weather-Website/
+│   ├── index.html
+│   ├── style.css
+│   ├── index.js
+│   └── README.md
+│
+├── Profile-App/
+│   ├── lib/
+│   │   └── main.dart
+│   ├── pubspec.yaml
+│   └── README.md
 │
 └── README.md
 ```
 
-### File Description
-
-| File | Responsibility |
-|---|---|
-| `iris_knn.py` | Contains the KNN classification implementation and evaluation workflow. |
-| `requirements.txt` | Lists the required Python dependencies. |
-| `README.md` | Provides project documentation and setup instructions. |
+*Note: This is a suggested organization. Adjust folder and file names according to your actual repository.*
 
 ---
 
-## ⚙️ Getting Started
+# 🎯 Learning Outcomes
 
-Follow these steps to run the project on your local machine.
+Through these projects, the following development concepts were practiced:
 
-### Prerequisites
-
-Make sure you have the following installed:
-
-- Python 3.x
-- pip package manager
-- Git
-- A code editor such as Visual Studio Code
-
-### 1. Clone the Repository
-
-Replace the repository URL with your actual GitHub repository URL.
-
-```bash
-git clone https://github.com/your-username/iris-knn-classifier.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd iris-knn-classifier
-```
-
-### 3. Create a Virtual Environment
-
-Creating a virtual environment helps keep project dependencies separate.
-
-```bash
-python -m venv venv
-```
-
-Activate the environment:
-
-**Windows**
-
-```bash
-venv\Scripts\activate
-```
-
-**Linux / macOS**
-
-```bash
-source venv/bin/activate
-```
-
-### 4. Install Dependencies
-
-Install Scikit-learn:
-
-```bash
-pip install scikit-learn
-```
-
-Alternatively, create a `requirements.txt` file containing:
-
-```text
-scikit-learn
-```
-
-Then install the dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-### 5. Run the Project
-
-```bash
-python iris_knn.py
-```
+- Building user interfaces with Flutter and Dart.
+- Understanding Flutter widgets and Material Design.
+- Implementing navigation between multiple screens.
+- Creating reusable Flutter components.
+- Displaying products using grid layouts.
+- Performing basic calculations in Dart.
+- Developing interactive web pages using HTML and JavaScript.
+- Integrating third-party APIs.
+- Fetching and processing JSON data.
+- Handling asynchronous operations using Async/Await.
+- Manipulating HTML elements using JavaScript.
+- Handling invalid API responses and network errors.
 
 ---
 
-## 🔄 Machine Learning Workflow
+# 🔮 Future Improvements
 
-The project follows a standard supervised machine learning pipeline.
+## My Shopping App
 
-### Workflow Overview
+- Implement functional Add to Cart functionality.
+- Add product quantity management.
+- Introduce product details screens.
+- Integrate Firebase or another database.
+- Add user authentication.
+- Implement order placement and checkout functionality.
+- Improve UI design and responsiveness.
 
-```text
-                 IRIS DATASET
-                      |
-                      v
-               DATASET LOADING
-                      |
-                      v
-               FEATURE SELECTION
-                      |
-                      v
-              TRAIN-TEST SPLITTING
-                      |
-              +-------+-------+
-              |               |
-              v               v
-         TRAINING DATA    TESTING DATA
-              |
-              v
-         INITIALIZE KNN
-             (K = 5)
-              |
-              v
-          MODEL FITTING
-              |
-              v
-        PREDICT TEST DATA
-              |
-              v
-       COMPARE PREDICTIONS
-        WITH ACTUAL LABELS
-              |
-              v
-        CALCULATE ACCURACY
-              |
-              v
-         MODEL EVALUATION
-```
+## Weather Website
 
-### Implementation
+- Add a multi-day weather forecast.
+- Implement location-based weather detection.
+- Add temperature and weather icons.
+- Improve responsive design.
+- Add recent city searches.
+- Improve API error handling.
+- Secure API key configuration.
 
-The following code demonstrates the complete classification workflow.
+## Profile App
 
-```python
-from sklearn.datasets import load_iris
-from sklearn.metrics import accuracy_score
-from sklearn.model_selection import train_test_split
-from sklearn.neighbors import KNeighborsClassifier
-
-iris = load_iris()
-
-X = iris.data
-y = iris.target
-
-X_train, X_test, y_train, y_test = train_test_split(
-    X,
-    y,
-    test_size=0.2,
-    random_state=42
-)
-
-model = KNeighborsClassifier(n_neighbors=5)
-
-model.fit(X_train, y_train)
-
-y_pred = model.predict(X_test)
-
-accuracy = accuracy_score(y_test, y_pred)
-
-print(f"KNN Model Accuracy: {accuracy * 100:.2f}%")
-```
-
-### Step-by-Step Explanation
-
-**1. Load the Dataset**
-
-```python
-iris = load_iris()
-```
-
-Loads the Iris dataset from Scikit-learn.
-
-**2. Separate Features and Labels**
-
-```python
-X = iris.data
-y = iris.target
-```
-
-- `X` contains the four flower measurements.
-- `y` contains the corresponding species labels.
-
-**3. Split the Dataset**
-
-```python
-X_train, X_test, y_train, y_test = train_test_split(
-    X,
-    y,
-    test_size=0.2,
-    random_state=42
-)
-```
-
-Divides the dataset into:
-
-- **80% Training Data:** Used to fit the classifier.
-- **20% Testing Data:** Used to evaluate its predictions.
-
-**4. Initialize the KNN Classifier**
-
-```python
-model = KNeighborsClassifier(n_neighbors=5)
-```
-
-Creates a KNN classifier that considers the five nearest neighbors when predicting a flower's species.
-
-**5. Fit the Model**
-
-```python
-model.fit(X_train, y_train)
-```
-
-Provides the training samples and their corresponding labels to the KNN classifier.
-
-**6. Generate Predictions**
-
-```python
-y_pred = model.predict(X_test)
-```
-
-Predicts the species labels for the testing samples.
-
-**7. Evaluate Model Performance**
-
-```python
-accuracy = accuracy_score(y_test, y_pred)
-```
-
-Compares the predicted labels with the actual labels and calculates the classification accuracy.
+- Improve the profile screen design.
+- Add social media links.
+- Include a dedicated skills section.
+- Add work experience and projects.
+- Implement editable profile information.
+- Improve responsive layouts for different screen sizes.
 
 ---
 
-## 🧠 Understanding the KNN Algorithm
+# 👨‍💻 Author
 
-**K-Nearest Neighbors (KNN)** is a supervised machine learning algorithm used for classification and regression problems.
+**Muneeb Ahmed**
 
-It works by identifying the closest training samples to a new data point and using their information to make a prediction.
+Software Engineering Student | Aspiring AI Engineer & Full-Stack Developer
 
-### How KNN Works
-
-1. Receive a new data point that needs classification.
-2. Calculate its distance from the training data points.
-3. Identify the K nearest neighbors.
-4. Examine the class labels of those neighbors.
-5. Assign the class with the highest number of votes.
-
-### Example: K = 5
-
-Suppose the model identifies the following five nearest neighbors:
-
-| Neighbor | Species |
-|---|---|
-| Neighbor 1 | Iris-setosa |
-| Neighbor 2 | Iris-versicolor |
-| Neighbor 3 | Iris-setosa |
-| Neighbor 4 | Iris-setosa |
-| Neighbor 5 | Iris-virginica |
-
-The predicted class is **Iris-setosa** because it receives the highest number of votes.
-
-### Euclidean Distance
-
-KNN commonly uses Euclidean distance to measure the distance between two data points.
-
-The formula is:
-
-\[
-d(x,y)=\sqrt{\sum_{i=1}^{n}(x_i-y_i)^2}
-\]
-
-Where:
-
-- `x` represents one data point.
-- `y` represents another data point.
-- `n` represents the number of features.
-- `d` represents the calculated distance.
-
-In this project, the classifier uses Scikit-learn's default Euclidean distance configuration.
+Interested in software development, mobile application development, web technologies, and artificial intelligence.
 
 ---
 
-## ⚙️ Model Configuration
+# ⭐ Support
 
-The KNN classifier uses the following configuration:
+If you find these projects useful for learning Flutter and web development, consider giving this repository a star on GitHub.
 
-| Parameter | Value |
-|---|---|
-| Algorithm | K-Nearest Neighbors |
-| Number of Neighbors (`k`) | 5 |
-| Distance Metric | Euclidean |
-| Training Split | 80% |
-| Testing Split | 20% |
-| Random State | 42 |
-| Evaluation Metric | Accuracy |
-
-### Why K = 5?
-
-The model considers five nearest neighbors when making a prediction.
-
-Using five neighbors allows the classifier to make decisions based on multiple nearby samples rather than relying on only one observation.
-
-The value of K can also be changed to experiment with different classification results.
-
----
-
-## 📊 Results and Evaluation
-
-<details>
-<summary><strong>View Model Evaluation Results</strong></summary>
-
-### Reported Model Performance
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Reported%20Accuracy-80.00%25-success?style=for-the-badge" alt="Reported Model Accuracy"/>
-</p>
-
-The reported KNN classifier accuracy for this experiment is **80%**.
-
-### Evaluation Summary
-
-| Metric | Result |
-|---|---:|
-| Total Dataset Samples | 150 |
-| Training Samples | 120 |
-| Testing Samples | 30 |
-| Correct Predictions | 24 |
-| Incorrect Predictions | 6 |
-| Reported Accuracy | 80.00% |
-
-### Result Interpretation
-
-The reported result demonstrates how KNN uses distances between flower measurements to classify samples into different species.
-
-In this experiment, 24 out of 30 testing samples were classified correctly.
-
-**Note:** The accuracy represents the reported experiment and is not a guarantee of performance on other datasets or future samples.
-
-</details>
-
----
-
-## 🔮 Future Improvements
-
-The project can be extended by exploring additional machine learning techniques and evaluation methods.
-
-- [ ] **Hyperparameter Tuning:** Experiment with different values of K to identify a suitable number of neighbors.
-- [ ] **Cross-Validation:** Implement k-fold cross-validation for more reliable evaluation.
-- [ ] **Confusion Matrix:** Analyze correct and incorrect predictions for each species.
-- [ ] **Additional Evaluation Metrics:** Calculate precision, recall, and F1-score.
-- [ ] **Data Visualization:** Visualize feature distributions and classification results using Matplotlib.
-- [ ] **Feature Scaling:** Apply standardization or normalization and compare the effect on distance-based predictions.
-- [ ] **Model Comparison:** Compare KNN with SVM, Decision Tree, and Logistic Regression.
-- [ ] **Interactive Prediction:** Develop a simple interface for entering flower measurements and receiving predictions.
-
----
-
-## 📚 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Understanding the fundamentals of supervised machine learning.
-- Loading and exploring datasets using Scikit-learn.
-- Separating numerical features from target labels.
-- Preparing training and testing datasets.
-- Implementing the K-Nearest Neighbors algorithm.
-- Understanding distance-based classification.
-- Fitting machine learning classifiers.
-- Generating predictions for unseen samples.
-- Evaluating classification performance using accuracy.
-- Understanding the basic machine learning development workflow.
-
----
-
-## 📄 License
-
-This project is intended for educational and learning purposes.
-
----
-
-<p align="center">
-  <strong>Internship Project | Machine Learning</strong>
-</p>
-
-<p align="center">
-  <em>Learning Machine Learning Through Practical Implementation. 🌸</em>
-</p>
-
-<p align="center">
-  ⭐ If you find this project interesting, consider giving the repository a star!
-</p>
+**Thank you for visiting!**
