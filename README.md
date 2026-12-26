@@ -1,18 +1,18 @@
 # 📱 Flutter & Web Development Projects
 
-### Mobile Applications | Web Development | Third-Party API Integration
+### Mobile Application Development | Frontend Development | API Integration
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Flutter-Mobile_Development-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Mobile_Development-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)" alt="Flutter">
-&#x20; \<img src="[https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)" alt="Dart">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-Web_Structure-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Web_Structure-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-Web_Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Web_Styling-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-Application_Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Application_Logic-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-Mobile_Development-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/HTML5-Web_Structure-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-Web_Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-Application_Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-\<p align="center">
-&#x20; \<strong>Three Practical Projects Exploring Mobile UI Development, Web Technologies, and API Integration\</strong>
-\</p>
+<p align="center">
+  A collection of three practical projects demonstrating mobile UI development, web development, application navigation, and third-party API integration.
+</p>
 
 ---
 
@@ -20,152 +20,139 @@
 
 This repository contains three application development projects built using **Flutter, Dart, HTML5, CSS3, and JavaScript**.
 
-Each project explores a different area of application development, including mobile application interfaces, multi-screen navigation, responsive web development, and integration with external APIs.
+Each project focuses on a different area of software development, providing practical experience in building mobile interfaces, creating interactive websites, navigating between application screens, and working with external APIs.
 
-The collection includes:
+### Projects Included
 
-- **My Shopping App:** A Flutter-based mobile shopping application featuring product categories, reusable product cards, shopping cart screens, and checkout interfaces.
-- **Weather Website:** A JavaScript-based web application that integrates the OpenWeatherMap API to retrieve and display current weather information.
-- **Profile App:** A Flutter-based mobile application that presents personal information and educational background through multiple screens.
-
-These projects demonstrate practical experience with UI development, application navigation, reusable components, asynchronous programming, API integration, JSON processing, and basic application logic.
-
----
-
-## 🚀 Projects Overview
-
-| Project             | Platform | Technologies                              | Main Focus                                                |
-| ------------------- | -------- | ----------------------------------------- | --------------------------------------------------------- |
-| 🛍️ My Shopping App | Mobile   | Flutter, Dart                             | Product categories, shopping cart, and checkout interface |
-| 🌦️ Weather Website | Web      | HTML, CSS, JavaScript, OpenWeatherMap API | Weather information and API integration                   |
-| 👤 Profile App      | Mobile   | Flutter, Dart                             | Personal information and educational background           |
+| Project | Platform | Technologies | Main Functionality |
+|---|---|---|---|
+| 🛍️ My Shopping App | Mobile | Flutter, Dart | Product categories, cart interface, and checkout screen |
+| 🌦️ Weather Website | Web | HTML, CSS, JavaScript, OpenWeatherMap API | Search and display current weather information |
+| 👤 Profile App | Mobile | Flutter, Dart | Personal information and educational background |
 
 ## 📑 Table of Contents
 
-- [My Shopping App](#-1-my-shopping-app)
-- [Weather Website](#-2-weather-website)
-- [Profile App](#-3-profile-app)
+- [1. My Shopping App](#-1-my-shopping-app)
+- [2. Weather Website](#-2-weather-website)
+- [3. Profile App](#-3-profile-app)
 - [Installation and Setup](#️-installation--setup)
 - [Repository Structure](#-repository-structure)
-- [Technical Skills Demonstrated](#-technical-skills-demonstrated)
+- [Technical Skills](#-technical-skills-demonstrated)
 - [Learning Outcomes](#-learning-outcomes)
 - [Future Improvements](#-future-improvements)
 - [About Me](#-about-me)
-- [Support](#-support)
 
 ---
 
 # 🛍️ 1. My Shopping App
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Flutter-Mobile_Application-02569B?style=flat-square&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Mobile_Application-02569B?style=flat-square\&logo=flutter\&logoColor=white)" alt="Flutter">
-&#x20; \<img src="[https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=flat-square&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=flat-square\&logo=dart\&logoColor=white)" alt="Dart">
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Flutter-Mobile_Application-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+</p>
 
-## 📖 Project Overview
+## Project Overview
 
 **My Shopping App** is a mobile shopping application developed using Flutter and Dart.
 
-The application provides a basic shopping experience where users can explore different product categories, view available products, navigate to a shopping cart, and proceed to an order confirmation screen.
+The application provides a basic shopping interface where users can explore different product categories, view products, access a shopping cart, and proceed to a checkout screen.
 
-The project focuses on Flutter's widget-based architecture, multi-screen navigation, reusable UI components, grid-based product displays, and basic price calculations.
+The main focus of this project is to understand Flutter's widget-based architecture, reusable components, screen navigation, grid layouts, and basic calculations.
 
-It demonstrates how Flutter can be used to build structured mobile application interfaces while maintaining reusable and organized code.
+## Key Features
 
-## ✨ Key Features
+| Feature | Description |
+|---|---|
+| Splash Screen | Displays an introductory screen before opening the home screen. |
+| Home Screen | Provides navigation to different shopping categories. |
+| Clothing Category | Displays clothing products in a two-column grid. |
+| Vegetables Category | Displays vegetable products with names and prices. |
+| Fruits Category | Displays fruit products with names and prices. |
+| Reusable Product Cards | Uses a reusable `ProductItem` widget to display product information. |
+| Shopping Cart | Displays predefined cart items and their prices. |
+| Price Calculation | Calculates the total price of the displayed cart items. |
+| Checkout Screen | Displays the calculated total and a Confirm Order button. |
 
-| Feature                | Description                                                                             |
-| ---------------------- | --------------------------------------------------------------------------------------- |
-| Splash Screen          | Displays the application name and welcome message before navigating to the home screen. |
-| Home Screen            | Provides navigation to different shopping categories.                                   |
-| Clothing Category      | Displays clothing products in a two-column grid layout.                                 |
-| Vegetables Category    | Displays vegetable products with their names and prices.                                |
-| Fruits Category        | Displays fruit products with their names and prices.                                    |
-| Reusable Product Cards | Displays product images, names, prices, and Add to Cart buttons.                        |
-| Shopping Cart          | Displays predefined shopping cart items and their prices.                               |
-| Price Calculation      | Calculates the total price of the displayed cart items.                                 |
-| Checkout Screen        | Displays the calculated order total and a Confirm Order button.                         |
-
-## 🔄 Application Workflow
+## Application Workflow
 
 ```text
-             APPLICATION START
-                     |
-                     v
-                SPLASH SCREEN
-                     |
-              (After 3 Seconds)
-                     |
-                     v
-                 HOME SCREEN
-                     |
-         +-----------+-----------+
-         |           |           |
-         v           v           v
-      CLOTHING   VEGETABLES     FRUITS
-         |           |           |
-         +-----------+-----------+
-                     |
-                     v
-                PRODUCT VIEW
-                     |
-                     v
-               SHOPPING CART
-                     |
-                     v
-              PRICE CALCULATION
-                     |
-                     v
-               CHECKOUT SCREEN
-                     |
-                     v
-              ORDER CONFIRMATION
+              APPLICATION START
+                      |
+                      v
+                 SPLASH SCREEN
+                      |
+               (After 3 Seconds)
+                      |
+                      v
+                  HOME SCREEN
+                      |
+          +-----------+-----------+
+          |           |           |
+          v           v           v
+       CLOTHING   VEGETABLES     FRUITS
+          |           |           |
+          +-----------+-----------+
+                      |
+                      v
+                 PRODUCT VIEW
+                      |
+                      v
+                SHOPPING CART
+                      |
+                      v
+               PRICE CALCULATION
+                      |
+                      v
+                CHECKOUT SCREEN
+                      |
+                      v
+               ORDER CONFIRMATION
 ```
 
-## 🛠️ Technologies & Implementation
+## Technologies and Components
 
-| Technology / Component        | Purpose                                                      |
-| ----------------------------- | ------------------------------------------------------------ |
-| Flutter                       | Framework for cross-platform mobile application development. |
-| Dart                          | Programming language used for application logic.             |
-| Material Design               | Provides UI components and visual structure.                 |
-| `MaterialApp`                 | Initializes the Flutter application.                         |
-| `Scaffold`                    | Provides the basic structure of application screens.         |
-| `Navigator.push()`            | Navigates between application screens.                       |
-| `Navigator.pushReplacement()` | Replaces the splash screen with the home screen.             |
-| `GridView.builder()`          | Displays products in a grid layout.                          |
-| `Image.network()`             | Loads product images from external URLs.                     |
-| `ProductItem`                 | Reusable product card widget.                                |
-| `fold()`                      | Calculates the total price of cart items.                    |
+| Technology / Component | Purpose |
+|---|---|
+| Flutter | Framework used to develop the mobile application. |
+| Dart | Programming language used for application logic. |
+| Material Design | Provides the application's UI components. |
+| `MaterialApp` | Initializes the Flutter application. |
+| `Scaffold` | Provides the basic structure of application screens. |
+| `Navigator.push()` | Navigates between application screens. |
+| `Navigator.pushReplacement()` | Replaces the splash screen with the home screen. |
+| `GridView.builder()` | Displays products in a grid layout. |
+| `Image.network()` | Loads product images from external URLs. |
+| `ProductItem` | Reusable widget for displaying product cards. |
+| `fold()` | Calculates the total price of cart items. |
 
-## 🧩 Main Application Components
+## Main Application Components
 
-| Component       | Responsibility                                    |
-| --------------- | ------------------------------------------------- |
-| `MyApp`         | Initializes the Flutter application.              |
-| `SplashScreen`  | Displays the introductory screen.                 |
-| `HomePage`      | Provides navigation to shopping categories.       |
-| `ClothingPage`  | Displays clothing products.                       |
-| `VegetablePage` | Displays vegetable products.                      |
-| `FruitPage`     | Displays fruit products.                          |
-| `ProductItem`   | Provides reusable product cards.                  |
-| `CartPage`      | Displays cart items and calculates the total.     |
-| `OrderPage`     | Displays the order total and confirmation button. |
+| Component | Responsibility |
+|---|---|
+| `MyApp` | Initializes the Flutter application. |
+| `SplashScreen` | Displays the introductory screen. |
+| `HomePage` | Provides navigation to shopping categories. |
+| `ClothingPage` | Displays clothing products. |
+| `VegetablePage` | Displays vegetable products. |
+| `FruitPage` | Displays fruit products. |
+| `ProductItem` | Displays reusable product cards. |
+| `CartPage` | Displays predefined cart items and calculates their total. |
+| `OrderPage` | Displays the order total and confirmation button. |
 
-## ⚙️ Implementation Highlights
+## Implementation Highlights
 
-- Developed application screens using Flutter's widget-based architecture.
-- Implemented multi-screen navigation using Flutter Navigator.
+- Built multiple application screens using Flutter widgets.
+- Implemented navigation using Flutter's Navigator.
 - Created a splash screen with a three-second navigation delay.
-- Used `GridView.builder()` to display products in a structured grid.
-- Developed reusable product components to reduce repeated UI code.
-- Used Dart's `fold()` method for calculating the cart total.
+- Used `GridView.builder()` to display products.
+- Created reusable product cards to avoid repeating UI code.
+- Used Dart's `fold()` method to calculate the cart total.
 - Loaded product images using external image URLs.
-- Organized the shopping workflow into separate screens.
+- Organized the application into separate screens and components.
 
-## ⚠️ Current Limitations
+## Current Limitations
 
-- Add to Cart buttons do not currently add products dynamically.
+- Add to Cart buttons do not dynamically add products to the cart.
 - Shopping cart items are predefined.
 - Product information is hardcoded.
 - Checkout confirmation is not connected to an order-processing system.
@@ -176,101 +163,101 @@ It demonstrates how Flutter can be used to build structured mobile application i
 
 # 🌦️ 2. Weather Website
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-Web_Structure-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Web_Structure-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-Application_Logic-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Application_Logic-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" alt="JavaScript">
-&#x20; \<img src="[https://img.shields.io/badge/API-OpenWeatherMap-orange?style=flat-square](https://img.shields.io/badge/API-OpenWeatherMap-orange?style=flat-square)" alt="OpenWeatherMap">
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-Web_Structure-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-Web_Styling-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-Application_Logic-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/API-OpenWeatherMap-orange?style=flat-square" alt="OpenWeatherMap">
+</p>
 
-## 📖 Project Overview
+## Project Overview
 
 **Weather Website** is an interactive web application developed using HTML5, CSS3, and JavaScript.
 
-The application integrates the **OpenWeatherMap Current Weather API** to retrieve weather information based on a city entered by the user.
+The application integrates the **OpenWeatherMap Current Weather API** to retrieve current weather information based on a city name entered by the user.
 
-It sends HTTP requests to the external weather service, processes the returned JSON response, and dynamically displays the available weather information without requiring a page reload.
+It sends an HTTP request to the weather service, processes the returned JSON response, and updates the website to display the available weather information without reloading the page.
 
-The project demonstrates practical experience with third-party API integration, asynchronous JavaScript, HTTP requests, DOM manipulation, JSON processing, and error handling.
+This project provides practical experience with API integration, asynchronous JavaScript, Fetch API, JSON processing, DOM manipulation, and error handling.
 
-## ✨ Key Features
+## Key Features
 
-| Feature                   | Description                                                             |
-| ------------------------- | ----------------------------------------------------------------------- |
-| City Search               | Allows users to search for weather information by entering a city name. |
-| Weather API Integration   | Retrieves current weather information through OpenWeatherMap.           |
-| Temperature Display       | Displays temperature in Celsius.                                        |
-| Weather Description       | Shows conditions such as cloudy, clear, and rainy.                      |
-| Weather Emojis            | Displays weather-related emojis based on weather conditions.            |
-| Humidity Information      | Displays humidity percentage.                                           |
-| Wind Information          | Displays wind speed returned by the API.                                |
-| Precipitation Information | Displays available rainfall or snowfall measurements.                   |
-| Error Handling            | Displays messages when a city cannot be found or an API request fails.  |
-| Dynamic Content           | Updates weather information without reloading the page.                 |
+| Feature | Description |
+|---|---|
+| City Search | Allows users to search for weather information by city name. |
+| Weather API Integration | Retrieves current weather information from OpenWeatherMap. |
+| Temperature Display | Displays temperature in Celsius. |
+| Weather Description | Shows conditions such as cloudy, clear, and rainy. |
+| Weather Emojis | Displays weather-related emojis based on conditions. |
+| Humidity | Displays humidity percentage. |
+| Wind Information | Displays wind speed returned by the API. |
+| Precipitation | Displays available rainfall or snowfall measurements. |
+| Error Handling | Handles invalid city searches and API request errors. |
+| Dynamic Updates | Updates weather information without reloading the page. |
 
-## 🔄 Application Workflow
+## Application Workflow
 
 ```text
-            USER OPENS WEBSITE
-                     |
-                     v
-              ENTER CITY NAME
-                     |
-                     v
-               SUBMIT SEARCH
-                     |
-                     v
-             JAVASCRIPT EVENT
-                     |
-                     v
-              FETCH API REQUEST
-                     |
-                     v
-            OPENWEATHERMAP API
-                     |
-                     v
-               JSON RESPONSE
-                     |
-                     v
-           PROCESS WEATHER DATA
-                     |
-                     v
-           UPDATE WEBSITE CONTENT
-                     |
-             +-------+-------+
-             |               |
-             v               v
-       VALID RESPONSE     API ERROR
-             |               |
-             v               v
-      DISPLAY WEATHER   SHOW ERROR MESSAGE
+             USER OPENS WEBSITE
+                      |
+                      v
+               ENTER CITY NAME
+                      |
+                      v
+                SUBMIT SEARCH
+                      |
+                      v
+              JAVASCRIPT EVENT
+                      |
+                      v
+               FETCH API REQUEST
+                      |
+                      v
+             OPENWEATHERMAP API
+                      |
+                      v
+                JSON RESPONSE
+                      |
+                      v
+            PROCESS WEATHER DATA
+                      |
+                      v
+            UPDATE WEBSITE CONTENT
+                      |
+               +------+------+
+               |             |
+               v             v
+        VALID RESPONSE    API ERROR
+               |             |
+               v             v
+        DISPLAY WEATHER  SHOW ERROR MESSAGE
 ```
 
-## 🌤️ Weather Information
+## Weather Information
 
-| Information         | Description                                           |
-| ------------------- | ----------------------------------------------------- |
-| City Name           | Displays the searched city.                           |
-| Temperature         | Shows temperature in Celsius.                         |
-| Weather Description | Displays the current weather condition.               |
-| Weather Emoji       | Shows an emoji based on weather conditions.           |
-| Humidity            | Displays humidity percentage.                         |
-| Wind Speed          | Displays wind speed returned by the API.              |
-| Precipitation       | Displays available rainfall or snowfall measurements. |
+| Information | Description |
+|---|---|
+| City Name | Displays the searched city. |
+| Temperature | Shows temperature in Celsius. |
+| Weather Description | Displays the current weather condition. |
+| Weather Emoji | Shows an emoji based on weather conditions. |
+| Humidity | Displays humidity percentage. |
+| Wind Speed | Displays wind speed returned by the API. |
+| Precipitation | Displays available rainfall or snowfall measurements. |
 
-## 🛠️ Technologies Used
+## Technologies Used
 
-| Technology         | Purpose                                                 |
-| ------------------ | ------------------------------------------------------- |
-| HTML5              | Defines the website structure and content.              |
-| CSS3               | Handles styling, layouts, and visual presentation.      |
-| JavaScript         | Implements application logic and dynamic functionality. |
-| Fetch API          | Sends HTTP requests to the weather service.             |
-| OpenWeatherMap API | Provides current weather information.                   |
-| DOM Manipulation   | Updates website elements dynamically.                   |
-| JSON               | Handles structured API response data.                   |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Defines the website structure and content. |
+| CSS3 | Handles styling, layouts, and visual presentation. |
+| JavaScript | Implements application logic and dynamic functionality. |
+| Fetch API | Sends HTTP requests to the weather service. |
+| OpenWeatherMap API | Provides current weather information. |
+| DOM Manipulation | Updates website elements dynamically. |
+| JSON | Handles structured API response data. |
 
-## 🔌 API Integration
+## API Integration
 
 The application uses the OpenWeatherMap Current Weather Data API.
 
@@ -282,10 +269,10 @@ https://api.openweathermap.org/data/2.5/weather
 
 ### Request Parameters
 
-| Parameter      | Description                      |
-| -------------- | -------------------------------- |
-| `q`            | City name entered by the user.   |
-| `appid`        | OpenWeatherMap API key.          |
+| Parameter | Description |
+|---|---|
+| `q` | City name entered by the user. |
+| `appid` | OpenWeatherMap API key. |
 | `units=metric` | Requests temperature in Celsius. |
 
 ### Example API Request
@@ -294,103 +281,101 @@ https://api.openweathermap.org/data/2.5/weather
 https://api.openweathermap.org/data/2.5/weather?q=Karachi&appid=YOUR_API_KEY&units=metric
 ```
 
-### JavaScript Concepts Implemented
+### JavaScript Concepts
 
-- Async/Await
 - Fetch API
+- Async/Await
 - Promises
-- Try/Catch Error Handling
-- DOM Manipulation
-- Event Listeners
-- Conditional Statements
-- JSON Response Handling
-- Asynchronous Programming
+- Try/Catch error handling
+- DOM manipulation
+- Event listeners
+- Conditional statements
+- JSON response processing
+- Asynchronous programming
 
-## ⚠️ Current Limitations
+## Current Limitations
 
 - Weather information is searched by city name only.
 - Automatic location detection is not implemented.
 - Multi-day weather forecasting is not available.
 - An internet connection and API availability are required.
-- Precipitation information depends on the rainfall and snowfall measurements returned by the API.
-- API key protection requires additional security measures for public deployment.
+- Precipitation information depends on the measurements returned by the API.
+- Client-side API keys can be viewed by website visitors and require additional protection for public deployment.
 
 ---
 
 # 👤 3. Profile App
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Flutter-Mobile_Application-02569B?style=flat-square&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Mobile_Application-02569B?style=flat-square\&logo=flutter\&logoColor=white)" alt="Flutter">
-&#x20; \<img src="[https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=flat-square&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=flat-square\&logo=dart\&logoColor=white)" alt="Dart">
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Flutter-Mobile_Application-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-Programming_Language-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+</p>
 
-## 📖 Project Overview
+## Project Overview
 
 **Profile App** is a personal profile mobile application developed using Flutter and Dart.
 
-The application presents personal information and educational background through multiple screens. Users can navigate between a welcome page, personal profile page, and education page.
+The application presents personal information and educational background through multiple screens. Users can navigate between a welcome screen, personal profile screen, and education screen.
 
-The project focuses on Flutter UI development, screen navigation, image presentation, text styling, and organizing application layouts using built-in widgets.
+The main purpose of this project is to practice Flutter UI development, screen navigation, image presentation, text styling, and organizing layouts with built-in widgets.
 
-It demonstrates how Flutter can be used to create a simple, structured, and multi-screen personal information application.
+## Key Features
 
-## ✨ Key Features
+| Feature | Description |
+|---|---|
+| Welcome Screen | Displays a welcome message and profile introduction. |
+| Profile Information | Presents personal details such as name, telephone number, email, and GitHub information. |
+| Profile Image | Displays a profile picture using a network image. |
+| Education Screen | Presents educational qualifications and institution names. |
+| Multi-Screen Navigation | Supports navigation between the welcome, profile, and education screens. |
+| Custom Styling | Uses background colors, text styles, spacing, and Flutter widgets. |
 
-| Feature                 | Description                                                                                 |
-| ----------------------- | ------------------------------------------------------------------------------------------- |
-| Welcome Screen          | Displays a welcome message and profile introduction.                                        |
-| Profile Information     | Presents personal details such as name, contact information, email, and GitHub information. |
-| Profile Image           | Displays a profile picture using a network image.                                           |
-| Education Screen        | Presents educational qualifications and institution names.                                  |
-| Multi-Screen Navigation | Supports navigation between welcome, profile, and education screens.                        |
-| Custom Styling          | Uses background colors, text styles, spacing, and Flutter widgets.                          |
-
-## 🔄 Application Workflow
+## Application Workflow
 
 ```text
-             APPLICATION START
-                     |
-                     v
-               WELCOME SCREEN
-                     |
-                     v
-                SEE MY INFO
-                     |
-                     v
-            PROFILE INFORMATION
-                     |
-                     v
-                 EDUCATION
-                     |
-                     v
-           ACADEMIC QUALIFICATIONS
+              APPLICATION START
+                      |
+                      v
+                WELCOME SCREEN
+                      |
+                      v
+                 SEE MY INFO
+                      |
+                      v
+             PROFILE INFORMATION
+                      |
+                      v
+                  EDUCATION
+                      |
+                      v
+            ACADEMIC QUALIFICATIONS
 ```
 
-## 🛠️ Technologies & Components
+## Technologies and Components
 
-| Technology / Component | Purpose                                       |
-| ---------------------- | --------------------------------------------- |
-| Flutter                | Mobile application development framework.     |
-| Dart                   | Programming language.                         |
-| Material Design        | Provides UI components and layouts.           |
-| Navigator              | Handles navigation between screens.           |
-| `CircleAvatar`         | Displays the profile image.                   |
-| `Image.network()`      | Loads images from external URLs.              |
-| `Column`               | Organizes elements vertically.                |
-| `Container`            | Provides layout and styling.                  |
-| `Text`                 | Displays profile and educational information. |
-| `ElevatedButton`       | Provides interactive navigation buttons.      |
+| Technology / Component | Purpose |
+|---|---|
+| Flutter | Framework for mobile application development. |
+| Dart | Programming language used in the application. |
+| Material Design | Provides UI components and layouts. |
+| Navigator | Handles navigation between screens. |
+| `CircleAvatar` | Displays the profile image. |
+| `Image.network()` | Loads images from external URLs. |
+| `Column` | Organizes elements vertically. |
+| `Container` | Provides layout and styling. |
+| `Text` | Displays profile and educational information. |
+| `ElevatedButton` | Provides interactive navigation buttons. |
 
-## 🧩 Main Application Components
+## Main Application Components
 
-| Component    | Responsibility                         |
-| ------------ | -------------------------------------- |
-| `MyApp`      | Initializes the Flutter application.   |
-| `FirstPage`  | Displays the welcome screen.           |
+| Component | Responsibility |
+|---|---|
+| `MyApp` | Initializes the Flutter application. |
+| `FirstPage` | Displays the welcome screen. |
 | `SecondPage` | Displays personal profile information. |
-| `ThirdPage`  | Displays educational background.       |
+| `ThirdPage` | Displays educational background. |
 
-## 📚 Information Displayed
+## Information Displayed
 
 ### Personal Information
 
@@ -402,13 +387,13 @@ It demonstrates how Flutter can be used to create a simple, structured, and mult
 
 ### Educational Background
 
-| Qualification              | Institution                                       |
-| -------------------------- | ------------------------------------------------- |
+| Qualification | Institution |
+|---|---|
 | BS in Software Engineering | Sir Syed University of Engineering and Technology |
-| SSC                        | Army Public School (COD)                          |
-| HSC                        | Government Degree Boys College (Gulistan-e-Johar) |
+| SSC | Army Public School (COD) |
+| HSC | Government Degree Boys College (Gulistan-e-Johar) |
 
-## ⚠️ Current Limitations
+## Current Limitations
 
 - Profile information is hardcoded.
 - Profile editing functionality is not implemented.
@@ -420,24 +405,26 @@ It demonstrates how Flutter can be used to create a simple, structured, and mult
 
 # ⚙️ Installation & Setup
 
-Follow the instructions below to run each project locally.
+Follow these instructions to run the projects on your local machine.
 
 ## Prerequisites
 
-Make sure the following tools are installed:
+Install the following tools:
 
 - [Flutter SDK](https://docs.flutter.dev/get-started/install)
 - [Dart SDK](https://dart.dev/get-dart)
 - [Android Studio](https://developer.android.com/studio) or [Visual Studio Code](https://code.visualstudio.com/)
 - Google Chrome or another modern web browser
-- Internet connection
-- OpenWeatherMap API key for the Weather Website
+- An internet connection
+- An OpenWeatherMap API key for the Weather Website
 
 ## 1. Clone the Repository
 
 ```bash
 git clone YOUR_REPOSITORY_URL
 ```
+
+Replace `YOUR_REPOSITORY_URL` with your actual GitHub repository URL.
 
 Navigate to the repository:
 
@@ -447,13 +434,13 @@ cd Flutter-and-Web-Development-Projects
 
 ## 2. Run My Shopping App
 
-Navigate to the shopping application directory:
+Navigate to the shopping application folder:
 
 ```bash
 cd Shopping-App
 ```
 
-Install dependencies:
+Install the required Flutter dependencies:
 
 ```bash
 flutter pub get
@@ -465,9 +452,9 @@ Run the application:
 flutter run
 ```
 
-## 3. Run Weather Website
+## 3. Run the Weather Website
 
-Navigate to the weather website directory:
+Navigate to the weather website folder:
 
 ```bash
 cd Weather-Website
@@ -481,19 +468,19 @@ const apiKey = "YOUR_OPENWEATHERMAP_API_KEY";
 
 Open `index.html` in your browser.
 
-You can also use the Live Server extension in Visual Studio Code.
+Alternatively, use the Live Server extension in Visual Studio Code.
 
-**Security Note:** Never commit an actual API key to a public GitHub repository. Client-side API keys can be inspected by website visitors. Use appropriate API restrictions and a secure backend proxy when stronger credential protection is required.
+**Security Note:** Do not commit a real API key to a public GitHub repository. Client-side API keys can be inspected by website visitors. Use appropriate API restrictions and consider a secure backend proxy when stronger credential protection is required.
 
-## 4. Run Profile App
+## 4. Run the Profile App
 
-Navigate to the profile application directory:
+Navigate to the profile application folder:
 
 ```bash
 cd Profile-App
 ```
 
-Install Flutter dependencies:
+Install the required Flutter dependencies:
 
 ```bash
 flutter pub get
@@ -509,7 +496,7 @@ flutter run
 
 # 📂 Repository Structure
 
-The following represents the suggested organization of the three projects. Actual folder and file names may differ depending on the repository implementation.
+The following is a suggested organization for the three projects. Actual folder and file names may differ depending on the repository implementation.
 
 ```text
 Flutter-and-Web-Development-Projects/
@@ -539,21 +526,21 @@ Flutter-and-Web-Development-Projects/
 
 # 🧠 Technical Skills Demonstrated
 
-These projects provide practical exposure to different areas of application development.
+These projects demonstrate practical experience with different areas of application development.
 
-| Area                     | Technologies & Concepts                             |
-| ------------------------ | --------------------------------------------------- |
-| Mobile Development       | Flutter, Dart, Material Design                      |
-| UI Development           | Widgets, layouts, reusable components               |
-| Navigation               | Multi-screen navigation using Navigator             |
-| Product Display          | GridView and reusable product cards                 |
-| Programming Logic        | Variables, functions, collections, and calculations |
-| Web Development          | HTML5, CSS3, JavaScript                             |
-| API Integration          | HTTP requests and third-party APIs                  |
-| Asynchronous Programming | Fetch API, Promises, Async/Await                    |
-| Data Handling            | JSON response processing                            |
-| Error Handling           | Try/Catch and API error handling                    |
-| UI Interaction           | Event listeners and DOM manipulation                |
+| Area | Technologies and Concepts |
+|---|---|
+| Mobile Development | Flutter, Dart, Material Design |
+| UI Development | Widgets, layouts, reusable components |
+| Application Navigation | Multi-screen navigation using Navigator |
+| Product Display | GridView and reusable product cards |
+| Programming Logic | Variables, functions, collections, and calculations |
+| Web Development | HTML5, CSS3, JavaScript |
+| API Integration | HTTP requests and third-party APIs |
+| Asynchronous Programming | Fetch API, Promises, Async/Await |
+| Data Handling | JSON response processing |
+| Error Handling | Try/Catch and API error handling |
+| User Interaction | Event listeners and DOM manipulation |
 
 ---
 
@@ -567,7 +554,7 @@ Through these projects, I gained practical experience in:
 - Creating reusable UI components.
 - Displaying products through grid-based layouts.
 - Performing basic calculations using Dart.
-- Building interactive websites with HTML, CSS, and JavaScript.
+- Building interactive websites using HTML, CSS, and JavaScript.
 - Integrating third-party APIs into web applications.
 - Fetching and processing JSON response data.
 - Handling asynchronous operations using Async/Await.
@@ -595,7 +582,7 @@ The following enhancements could extend the functionality of these projects.
 
 - [ ] Add multi-day weather forecasting.
 - [ ] Implement location-based weather detection.
-- [ ] Add improved temperature and weather icons.
+- [ ] Add improved weather icons and visual elements.
 - [ ] Improve responsive design.
 - [ ] Add recent city searches.
 - [ ] Improve API error handling.
@@ -614,7 +601,7 @@ The following enhancements could extend the functionality of these projects.
 
 # 👨‍💻 About Me
 
-I am an aspiring **AI Engineer and Full-Stack Developer** with a strong interest in building practical software applications, exploring emerging technologies, and solving real-world problems through engineering.
+I am an aspiring **AI Engineer and Full-Stack Developer** interested in building practical software applications, exploring emerging technologies, and solving real-world problems through software engineering.
 
 My technical interests include:
 
@@ -627,8 +614,14 @@ My technical interests include:
 - Full-Stack Web Development
 - Software Engineering
 
-I enjoy developing hands-on projects, experimenting with different technologies, and continuously improving my engineering skills through practical implementation.
+I enjoy developing hands-on projects, experimenting with different technologies, solving technical problems, and continuously improving my development skills.
 
 ---
 
-#
+<p align="center">
+  <strong>Thank you for visiting my repository!</strong>
+</p>
+
+<p align="center">
+  If you find these projects useful, consider giving the repository a ⭐ on GitHub.
+</p>
