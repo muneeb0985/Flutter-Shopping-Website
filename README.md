@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  A collection of three practical projects demonstrating mobile UI development, web development, application navigation, and third-party API integration.
+  A collection of three practical software development projects demonstrating Flutter mobile applications, interactive web development, UI design, application navigation, and third-party API integration.
 </p>
 
 ---
@@ -20,21 +20,22 @@
 
 This repository contains three application development projects built using **Flutter, Dart, HTML5, CSS3, and JavaScript**.
 
-Each project focuses on a different area of software development, providing practical experience in building mobile interfaces, creating interactive websites, navigating between application screens, and working with external APIs.
+Each project focuses on a different area of software development, providing hands-on experience in building mobile interfaces, creating interactive websites, navigating between application screens, and integrating external APIs.
 
 ### Projects Included
 
 | Project | Platform | Technologies | Main Functionality |
 |---|---|---|---|
-| 🛍️ My Shopping App | Mobile | Flutter, Dart | Product categories, cart interface, and checkout screen |
+| 🛍️ My Shopping App | Mobile | Flutter, Dart | Product categories, shopping cart interface, and checkout screen |
 | 🌦️ Weather Website | Web | HTML, CSS, JavaScript, OpenWeatherMap API | Search and display current weather information |
 | 👤 Profile App | Mobile | Flutter, Dart | Personal information and educational background |
 
 ## 📑 Table of Contents
 
-- [1. My Shopping App](#-1-my-shopping-app)
-- [2. Weather Website](#-2-weather-website)
-- [3. Profile App](#-3-profile-app)
+- [Overview](#-overview)
+- [My Shopping App](#-1-my-shopping-app)
+- [Weather Website](#-2-weather-website)
+- [Profile App](#-3-profile-app)
 - [Installation and Setup](#️-installation--setup)
 - [Repository Structure](#-repository-structure)
 - [Technical Skills](#-technical-skills-demonstrated)
@@ -57,7 +58,7 @@ Each project focuses on a different area of software development, providing prac
 
 The application provides a basic shopping interface where users can explore different product categories, view products, access a shopping cart, and proceed to a checkout screen.
 
-The main focus of this project is to understand Flutter's widget-based architecture, reusable components, screen navigation, grid layouts, and basic calculations.
+The main objective of this project is to understand Flutter's widget-based architecture, reusable components, screen navigation, grid layouts, and basic calculations.
 
 ## Key Features
 
@@ -70,7 +71,7 @@ The main focus of this project is to understand Flutter's widget-based architect
 | Fruits Category | Displays fruit products with names and prices. |
 | Reusable Product Cards | Uses a reusable `ProductItem` widget to display product information. |
 | Shopping Cart | Displays predefined cart items and their prices. |
-| Price Calculation | Calculates the total price of the displayed cart items. |
+| Price Calculation | Calculates the total price of displayed cart items. |
 | Checkout Screen | Displays the calculated total and a Confirm Order button. |
 
 ## Application Workflow
@@ -79,34 +80,34 @@ The main focus of this project is to understand Flutter's widget-based architect
               APPLICATION START
                       |
                       v
-                 SPLASH SCREEN
+                  SPLASH SCREEN
                       |
-               (After 3 Seconds)
-                      |
-                      v
-                  HOME SCREEN
-                      |
-          +-----------+-----------+
-          |           |           |
-          v           v           v
-       CLOTHING   VEGETABLES     FRUITS
-          |           |           |
-          +-----------+-----------+
+                (After 3 Seconds)
                       |
                       v
-                 PRODUCT VIEW
+                   HOME SCREEN
+                      |
+           +-----------+-----------+
+           |           |           |
+           v           v           v
+        CLOTHING   VEGETABLES     FRUITS
+           |           |           |
+           +-----------+-----------+
                       |
                       v
-                SHOPPING CART
+                  PRODUCT VIEW
                       |
                       v
-               PRICE CALCULATION
+                 SHOPPING CART
                       |
                       v
-                CHECKOUT SCREEN
+                PRICE CALCULATION
                       |
                       v
-               ORDER CONFIRMATION
+                 CHECKOUT SCREEN
+                      |
+                      v
+                ORDER CONFIRMATION
 ```
 
 ## Technologies and Components
@@ -176,7 +177,7 @@ The main focus of this project is to understand Flutter's widget-based architect
 
 The application integrates the **OpenWeatherMap Current Weather API** to retrieve current weather information based on a city name entered by the user.
 
-It sends an HTTP request to the weather service, processes the returned JSON response, and updates the website to display the available weather information without reloading the page.
+It sends an HTTP request to the weather service, processes the returned JSON response, and updates the website to display available weather information without reloading the page.
 
 This project provides practical experience with API integration, asynchronous JavaScript, Fetch API, JSON processing, DOM manipulation, and error handling.
 
@@ -201,36 +202,36 @@ This project provides practical experience with API integration, asynchronous Ja
              USER OPENS WEBSITE
                       |
                       v
-               ENTER CITY NAME
+                ENTER CITY NAME
                       |
                       v
-                SUBMIT SEARCH
+                 SUBMIT SEARCH
                       |
                       v
-              JAVASCRIPT EVENT
+               JAVASCRIPT EVENT
                       |
                       v
-               FETCH API REQUEST
+                FETCH API REQUEST
                       |
                       v
-             OPENWEATHERMAP API
+              OPENWEATHERMAP API
                       |
                       v
-                JSON RESPONSE
+                 JSON RESPONSE
                       |
                       v
-            PROCESS WEATHER DATA
+             PROCESS WEATHER DATA
                       |
                       v
-            UPDATE WEBSITE CONTENT
+             UPDATE WEBSITE CONTENT
                       |
-               +------+------+
-               |             |
-               v             v
-        VALID RESPONSE    API ERROR
-               |             |
-               v             v
-        DISPLAY WEATHER  SHOW ERROR MESSAGE
+                +------+------+
+                |             |
+                v             v
+         VALID RESPONSE    API ERROR
+                |             |
+                v             v
+         DISPLAY WEATHER  SHOW ERROR MESSAGE
 ```
 
 ## Weather Information
@@ -336,19 +337,19 @@ The main purpose of this project is to practice Flutter UI development, screen n
               APPLICATION START
                       |
                       v
-                WELCOME SCREEN
+                 WELCOME SCREEN
                       |
                       v
-                 SEE MY INFO
+                  SEE MY INFO
                       |
                       v
-             PROFILE INFORMATION
+              PROFILE INFORMATION
                       |
                       v
-                  EDUCATION
+                   EDUCATION
                       |
                       v
-            ACADEMIC QUALIFICATIONS
+             ACADEMIC QUALIFICATIONS
 ```
 
 ## Technologies and Components
