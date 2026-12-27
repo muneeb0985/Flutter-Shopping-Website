@@ -3,7 +3,7 @@
 ### Mobile Application Development | Frontend Development | API Integration
 
 <p align="center">
- ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+ 
 </p>
 
 ---
